@@ -14,7 +14,7 @@ const About = () => (
             <a href="https://www.iiit.ac.in/" target="_blank" rel="noopener noreferrer">
               International Institute of Information Technology, Hyderabad
             </a>
-            . I am fortunate to be advised for my Honours by{' '}
+            . I am extremely fortunate to be advised for my Honours by{' '}
             <a href="https://suryajith.github.io/" target="_blank" rel="noopener noreferrer">
               Prof. Suryajith Chillara
             </a>
@@ -26,8 +26,8 @@ const About = () => (
           </p>
 
           <p>
-            I am broadly interested in algebraic complexity. I am currently working on lower bounds against various algebraic computational models. I am also interested in boolean circuit complexity. See my{' '}
-            <Link to="/research">research page</Link> for more information. I am also fascinated by various graph theoretical and combinatorial problems - specifically, graph reconstruction and infinite graph theory.
+            I am broadly interested in algebraic complexity - specifically, I currently work on proving lower bounds against various algebraic computational models. Within complexity, I am also interested in boolean circuit complexity and pseudorandomness. See my{' '}
+            <Link to="/research">research page</Link> for more information about current research. I am also fascinated by various graph theoretical and combinatorial problems - specifically, graph reconstruction and infinite graph theory hold the most interest. If you are interested in similar topics and want to talk, feel free to contact me!
           </p>
 
           <hr className="divider" />
