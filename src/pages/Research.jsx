@@ -21,7 +21,7 @@ const Research = () => (
       <h1>Research</h1>
 
       <h2>Papers</h2>
-
+      <h3>Note that it is the convention in Theoretical CS to order authors in alphabetic order of their last names. Unrelated, but if your last name starts with W, X, Y or Z I would be thrilled to collaborate with you - just let me know! </h3>
       <ul className="paper-list">
         {papers.map(paper => (
           <li key={paper.id} className="paper-item" id={paper.id}>
