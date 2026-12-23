@@ -30,6 +30,9 @@ const About = () => (
             <Link to="/research">research page</Link> for more information about current research. I am also fascinated by various graph theoretical and combinatorial problems - specifically, graph reconstruction and infinite graph theory hold the most interest. If you are interested in similar topics and want to talk, feel free to contact me!
           </p>
 
+          <p>
+            In my school years, I <a href="https://ltrc.iiit.ac.in/plo/previous.html" target="_blank" rel="noopener noreferrer"> represented India twice </a> at the <a href="https://ioling.org/" target="_blank" rel="noopener noreferrer"> International Linguistics Olympiad </a> in 2023 and 2024, and won two Bronze medals at the <a href=" https://aplo.asia/results/aplo-2024-results/" target="_blank" rel="noopener noreferrer"> Asia Pacific Linguistics Olympiad </a> in 2023 and 2024.
+          </p>
           <hr className="divider" />
 
           {/* <p style={{ fontFamily: 'var(--font-ui)', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
